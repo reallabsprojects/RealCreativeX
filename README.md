@@ -3,7 +3,7 @@
 **A free creative workspace for designers and editors on Windows.**  
 **محیط کار رایگان برای طراح‌ها و ادیتورها در ویندوز.**
 
-[**Download Beta 8 for Windows x64**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.8) · [**دانلود بتا**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.8) · [فارسی](#معرفی-فارسی)
+[**Download Beta 9 for Windows x64**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9) · [**دانلود بتا**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9) · [فارسی](#معرفی-فارسی)
 
 RealCreativeX brings font management, file previews, and palette design together in one desktop app. The interface is available in English and Persian.
 
@@ -15,15 +15,15 @@ RealCreativeX brings font management, file previews, and palette design together
 
 ## Install on Windows
 
-1. Open the [Beta 8 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.8).
-2. Under **Assets**, download `RealCreativeX-1.0-Beta8-Setup-x64.exe` and `Setup-SHA256.txt`. The **Source code** archives are not installers.
+1. Open the [Beta 9 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9).
+2. Under **Assets**, download `RealCreativeX-1.0-Beta9-Setup-x64.exe` and `Setup-SHA256.txt`. The **Source code** archives are not installers.
 3. Run this command in PowerShell from the download folder and compare the result with the value in `Setup-SHA256.txt` before running the installer:
 
    ```powershell
-   Get-FileHash .\RealCreativeX-1.0-Beta8-Setup-x64.exe -Algorithm SHA256
+   Get-FileHash .\RealCreativeX-1.0-Beta9-Setup-x64.exe -Algorithm SHA256
    ```
 
-This is a pre-release and the installer is unsigned. No separate Python installation is required. Beta 8 retains the Beta 7 catalogue and preferences; older profiles are not moved. Close the app and back up the Beta 7 profile first. On Windows drives without hard links, a verified catalogue copy appears under its final name only after it is complete.
+Beta 9 is a Windows x64 preview with an unsigned installer. A clean Windows installation and Authenticode signing have not been verified. Close RealCreativeX and back up your catalogue and settings before testing an upgrade. [Beta 8 remains available](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.8).
 
 ## معرفی فارسی
 
@@ -33,7 +33,7 @@ RealCreativeX ابزارهای مدیریت فونت، پیش‌نمایش فا�
 - **کتابخانهٔ فایل:** روی منابع برچسب بگذارید و بدون جابه‌جا کردن فایل‌های اصلی، آن‌ها را در مجموعه‌های مجازی مرتب کنید. تصویر، متن و فریم ویدیو برای فایل‌های سازگار پیش‌نمایش دارند. برای منابعی مثل اکشن فتوشاپ، برنامه فقط راهنمای واردکردن را نشان می‌دهد و اکشن را اجرا نمی‌کند.
 - **استودیوی رنگ:** پالت ۳ تا ۸ رنگه بسازید، رنگ‌ها را قفل کنید، کنتراست را بسنجید و خروجی CSS یا GPL بگیرید.
 
-**نصب:** از بخش **Assets** در [صفحهٔ انتشار](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.8)، فایل نصاب x64 را بگیرید. پیش از اجرا، SHA-256 آن را با فایل `Setup-SHA256.txt` مقایسه کنید. نسخه آزمایشی است و نصاب امضای دیجیتال ندارد. برای ارتقا، ابتدا برنامه را ببندید و از پروفایل بتا ۷ پشتیبان بگیرید. بتا ۸ همان فهرست و تنظیمات بتا ۷ را نگه می‌دارد. روی درایوهایی که پیوند سخت ندارند، فایل بازیابی پس از کامل‌شدن با نام نهایی ظاهر می‌شود.
+**نصب:** از بخش **Assets** در [پیش‌انتشار بتا ۹](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9)، نصاب x64 و `Setup-SHA256.txt` را بگیرید و پیش از اجرا هش را مقایسه کنید. نصاب امضا ندارد و نصب تمیز ویندوز تأیید نشده است. پیش از آزمون ارتقا، برنامه را ببندید و از فهرست و تنظیمات پشتیبان بگیرید.
 
 ## Feedback · بازخورد
 
