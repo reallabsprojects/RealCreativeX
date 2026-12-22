@@ -87,3 +87,5 @@ Include the exact release, Windows version, app language, and steps to reproduce
 Built by **Real Labs** · Creator: **Amir Mirbagheri**
 
 [YouTube](https://www.youtube.com/@RealLabsProjects) · [Instagram](https://www.instagram.com/reallabsprojects/) · [Telegram](https://t.me/Reallabsprojects)
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
