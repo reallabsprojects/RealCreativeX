@@ -5,3 +5,6 @@
 /* Persian only. Installed Kalameh preferred; no font redistributed. */
 @font-face{font-family:RLKalameh;src:local("Kalameh"),local("Kalameh Regular");font-display:swap}
 html[lang=fa] body{font-family:RLKalameh,Vazir,system-ui,sans-serif}
+
+.release-verify{margin-block:12px}.release-verify code{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;white-space:normal;color:inherit}
+.previewgrid>*{min-width:0}

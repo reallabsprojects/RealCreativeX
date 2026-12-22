@@ -24,10 +24,10 @@ RealCreativeX brings font management, file previews, and palette design together
 ## Latest release — portable Audit 2
 
 1. Open the [Beta 9 Audit 2 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2).
-2. Download `RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip` and `SHA256SUMS.txt`; compare the SHA-256 before use.
+2. Download [`RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip`](https://github.com/reallabsprojects/RealCreativeX/releases/download/v1.0.0-beta.9-audit.2/RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip) and [`SHA256SUMS.txt`](https://github.com/reallabsprojects/RealCreativeX/releases/download/v1.0.0-beta.9-audit.2/SHA256SUMS.txt); compare the SHA-256 before use. In the download folder, run `Get-FileHash .\RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip -Algorithm SHA256` in PowerShell. Stop if the hash differs or Windows security blocks the file.
 3. Extract the full ZIP to a writable folder and run `Open-RealCreativeX.cmd`. It uses a separate `PortableProfile` and does not migrate an installed profile. Optional video processing requires FFmpeg separately.
 
-20 native Windows tests passed on this exact portable package after fresh extraction, plus launcher and font-worker checks. This is an unsigned Windows x64 portable prerelease, not a Setup installer or stable release. The GitHub-generated repository source archives contain distribution documentation, not the application source.
+20 native Windows tests passed on this exact portable package after fresh extraction, plus launcher and font-worker checks. This is an unsigned Windows x64 portable prerelease, not a Setup installer or stable release. The GitHub-generated repository source archives contain distribution documentation, not the application source. The portable package’s embedded SBOM uses the equivalent internal build identifier v1.0.0-beta.9.audit.2, while the GitHub release tag is v1.0.0-beta.9-audit.2. Use the release URL and published checksum above; neither the historic ZIP nor its tag has been changed.
 
 ## Previous Beta 9 Setup (not Audit 2)
 
@@ -55,7 +55,7 @@ RealCreativeX ابزارهای مدیریت فونت، پیش‌نمایش فا�
 
 ![استودیوی رنگ، بتا ۳](docs/assets/fa-04-color-studio.webp)
 
-**آخرین نسخهٔ پرتابل:** [بتا ۹ Audit 2](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2). فایل ZIP و SHA256SUMS.txt را بگیرید؛ پس از استخراج، Open-RealCreativeX.cmd را اجرا کنید. پروفایل پرتابل جداست؛ این نسخه امضا نشده، نصاب نیست و پایدار اعلام نشده است. ۲۰ آزمون ویندوز روی همین بسته پاس شد. آرشیو سورس خودکار گیت‌هاب شامل مستندات توزیع است، نه سورس برنامه.
+**آخرین نسخهٔ پرتابل:** [بتا ۹ Audit 2](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2). فایل ZIP و SHA256SUMS.txt را بگیرید؛ پس از استخراج، Open-RealCreativeX.cmd را اجرا کنید. پروفایل پرتابل جداست؛ این نسخه امضا نشده، نصاب نیست و پایدار اعلام نشده است. ۲۰ آزمون ویندوز روی همین بسته پاس شد. آرشیو سورس خودکار گیت‌هاب شامل مستندات توزیع است، نه سورس برنامه. شناسهٔ داخلی SBOM با نقطه و تگ گیت‌هاب با خط تیره نوشته شده است؛ برای تطبیق بسته از هش و لینک دقیق بالا استفاده کنید.
 
 **نصاب قبلی بتا ۹:** از بخش **Assets** در [پیش‌انتشار بتا ۹](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9)، نصاب x64 و `Setup-SHA256.txt` را بگیرید و پیش از اجرا هش را مقایسه کنید. نصاب امضا ندارد و نصب تمیز ویندوز تأیید نشده است. پیش از آزمون ارتقا، برنامه را ببندید و از فهرست و تنظیمات پشتیبان بگیرید.
 
