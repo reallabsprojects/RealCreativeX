@@ -1,13 +1,24 @@
 # RealCreativeX
 
-**A free creative workspace for designers and editors on Windows.**  
-**محیط کار رایگان برای طراح‌ها و ادیتورها در ویندوز.**
+**A free-to-use, closed-source Windows creative workspace for designers and editors.**
+
+**محیط کار رایگان و متن‌بسته برای طراح‌ها و ادیتورها در ویندوز.**
+
+**Release channel:** unsigned Windows x64 portable prerelease · personal and professional use at no charge · not a stable installer.
 
 [**Latest portable beta (Beta 9 Audit 2)**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2) · [**دانلود آخرین بتای پرتابل**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2) · [Website](https://reallabsprojects.github.io/RealCreativeX/en.html) · [فارسی](#معرفی-فارسی)
 
 ![Beta 9 Windows official release cover](docs/assets/beta9-windows-cover.png)
 
 RealCreativeX brings font management, file previews, and palette design together in one desktop app. The interface is available in English and Persian.
+
+## Latest release — portable Audit 2
+
+1. Open the [Beta 9 Audit 2 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2).
+2. Download [`RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip`](https://github.com/reallabsprojects/RealCreativeX/releases/download/v1.0.0-beta.9-audit.2/RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip) and [`SHA256SUMS.txt`](https://github.com/reallabsprojects/RealCreativeX/releases/download/v1.0.0-beta.9-audit.2/SHA256SUMS.txt); compare the SHA-256 before use. In the download folder, run `Get-FileHash .\RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip -Algorithm SHA256` in PowerShell. Stop if the hash differs or Windows security blocks the file.
+3. Extract the full ZIP to a writable folder and run `Open-RealCreativeX.cmd`. It uses a separate `PortableProfile` and does not migrate an installed profile. Optional video processing requires FFmpeg separately.
+
+20 native Windows tests passed on this exact portable package after fresh extraction, plus launcher and font-worker checks. This is an unsigned Windows x64 portable prerelease, not a Setup installer or stable release. The GitHub-generated repository source archives contain distribution documentation, not the application source. The portable package’s embedded SBOM uses the equivalent internal build identifier v1.0.0-beta.9.audit.2, while the GitHub release tag is v1.0.0-beta.9-audit.2. Use the release URL and published checksum above; neither the historic ZIP nor its tag has been changed.
 
 ## What you can do
 
@@ -20,14 +31,6 @@ RealCreativeX brings font management, file previews, and palette design together
 ![Asset Library, earlier Beta 3](docs/assets/en-03-asset-library.webp)
 
 ![Color Studio, earlier Beta 3](docs/assets/en-04-color-studio.webp)
-
-## Latest release — portable Audit 2
-
-1. Open the [Beta 9 Audit 2 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2).
-2. Download [`RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip`](https://github.com/reallabsprojects/RealCreativeX/releases/download/v1.0.0-beta.9-audit.2/RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip) and [`SHA256SUMS.txt`](https://github.com/reallabsprojects/RealCreativeX/releases/download/v1.0.0-beta.9-audit.2/SHA256SUMS.txt); compare the SHA-256 before use. In the download folder, run `Get-FileHash .\RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip -Algorithm SHA256` in PowerShell. Stop if the hash differs or Windows security blocks the file.
-3. Extract the full ZIP to a writable folder and run `Open-RealCreativeX.cmd`. It uses a separate `PortableProfile` and does not migrate an installed profile. Optional video processing requires FFmpeg separately.
-
-20 native Windows tests passed on this exact portable package after fresh extraction, plus launcher and font-worker checks. This is an unsigned Windows x64 portable prerelease, not a Setup installer or stable release. The GitHub-generated repository source archives contain distribution documentation, not the application source. The portable package’s embedded SBOM uses the equivalent internal build identifier v1.0.0-beta.9.audit.2, while the GitHub release tag is v1.0.0-beta.9-audit.2. Use the release URL and published checksum above; neither the historic ZIP nor its tag has been changed.
 
 ## Previous Beta 9 Setup (not Audit 2)
 
@@ -59,11 +62,20 @@ RealCreativeX ابزارهای مدیریت فونت، پیش‌نمایش فا�
 
 **نصاب قبلی بتا ۹:** از بخش **Assets** در [پیش‌انتشار بتا ۹](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9)، نصاب x64 و `Setup-SHA256.txt` را بگیرید و پیش از اجرا هش را مقایسه کنید. نصاب امضا ندارد و نصب تمیز ویندوز تأیید نشده است. پیش از آزمون ارتقا، برنامه را ببندید و از فهرست و تنظیمات پشتیبان بگیرید.
 
+## Rights and third-party notices / حقوق نرم‌افزار
+
+Copyright © 2026 Amir Mirbagheri / Real Labs. All rights reserved in the original RealCreativeX application code and visual identity. The compiled preview is free of charge for personal and professional use, as stated in the distributed package's notice. This repository provides public distribution and documentation, not an open-source release. Public access to a ZIP or this repository does not grant an additional source-code, artwork or redistribution license. GPL palette export is a file format feature, not a license grant for the application.
+
+Third-party components retain their own licenses. For the actual Beta 9 Audit 2 portable package, read its included NOTICE.txt, licenses/, runtime/LICENSE.txt and package-specific notices under runtime/packages/. Those files document CPython, SQLite, fontTools, Brotli, Qt / PySide6 / Shiboken and build-runtime components as applicable. The website's included Vazirmatn font has a separate [SIL Open Font License 1.1](docs/assets/Vazirmatn-OFL.txt). FFmpeg is an optional separate installation, not bundled. Nothing in this notice alters third-party terms.
+
+© ۲۰۲۶ امیر میرباقری / ریال لبز. تمام حقوق کد اصیل و هویت بصری RealCreativeX محفوظ است. استفادهٔ شخصی و حرفه‌ای از پیش‌انتشار اجرایی طبق اطلاعیهٔ داخل بسته رایگان است؛ مخزن عمومی مستندات و توزیع است، نه انتشار متن‌باز. دسترسی عمومی به فایل ZIP مجوز جدیدی برای سورس، آثار بصری یا بازتوزیع اعطا نمی‌کند. حقوق اجزای شخص ثالث به قوت خود باقی است؛ اطلاعیه‌ها و فایل‌های مجوز همراه همان بسته را بخوانید.
+
 ## Feedback · بازخورد
 
 [**Report a problem / گزارش مشکل**](https://github.com/reallabsprojects/RealCreativeX/issues)  
-Include your Windows version, app language, and steps to reproduce.  
-نسخهٔ ویندوز، زبان برنامه و مراحل رسیدن به مشکل را بنویسید.
+Include the exact release, Windows version, app language, and steps to reproduce. Remove private names, paths, catalogue contents and personal data from logs and screenshots before attaching them.
+
+نسخهٔ دقیق انتشار، نسخهٔ ویندوز، زبان برنامه و مراحل رسیدن به مشکل را بنویسید. نام و مسیر فایل‌های شخصی، محتوای کتابخانه و دادهٔ حساس را از گزارش و تصویر حذف کنید.
 
 Built by **Real Labs** · Creator: **Amir Mirbagheri**
 
