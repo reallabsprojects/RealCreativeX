@@ -3,7 +3,9 @@
 **A free creative workspace for designers and editors on Windows.**  
 **محیط کار رایگان برای طراح‌ها و ادیتورها در ویندوز.**
 
-[**Download Beta 9 for Windows x64**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9) · [**دانلود بتا**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9) · [فارسی](#معرفی-فارسی)
+[**Latest portable beta (Beta 9 Audit 2)**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2) · [**دانلود آخرین بتای پرتابل**](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2) · [Website](https://reallabsprojects.github.io/RealCreativeX/en.html) · [فارسی](#معرفی-فارسی)
+
+![Beta 9 Windows official release cover](docs/assets/beta9-windows-cover.png)
 
 RealCreativeX brings font management, file previews, and palette design together in one desktop app. The interface is available in English and Persian.
 
@@ -13,7 +15,21 @@ RealCreativeX brings font management, file previews, and palette design together
 - **File Library:** Sort, tag, and organize resources in virtual collections without moving the originals. Preview supported images, text, and video frames. For resources like Photoshop actions, see the required app and import steps; RealCreativeX does not execute the actions.
 - **Color Studio:** Generate a 3–8 color palette with six harmony modes, lock swatches, check contrast, and copy CSS or export a GPL palette.
 
-## Install on Windows
+## Interface screenshots (earlier Beta 3; not current Audit 2)
+
+![Asset Library, earlier Beta 3](docs/assets/en-03-asset-library.webp)
+
+![Color Studio, earlier Beta 3](docs/assets/en-04-color-studio.webp)
+
+## Latest release — portable Audit 2
+
+1. Open the [Beta 9 Audit 2 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2).
+2. Download `RealCreativeX-1.0-Beta9-Audit2-Portable-Win64.zip` and `SHA256SUMS.txt`; compare the SHA-256 before use.
+3. Extract the full ZIP to a writable folder and run `Open-RealCreativeX.cmd`. It uses a separate `PortableProfile` and does not migrate an installed profile. Optional video processing requires FFmpeg separately.
+
+20 native Windows tests passed on this exact portable package after fresh extraction, plus launcher and font-worker checks. This is an unsigned Windows x64 portable prerelease, not a Setup installer or stable release. The GitHub-generated repository source archives contain distribution documentation, not the application source.
+
+## Previous Beta 9 Setup (not Audit 2)
 
 1. Open the [Beta 9 release](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9).
 2. Under **Assets**, download `RealCreativeX-1.0-Beta9-Setup-x64.exe` and `Setup-SHA256.txt`. The **Source code** archives are not installers.
@@ -33,7 +49,15 @@ RealCreativeX ابزارهای مدیریت فونت، پیش‌نمایش فا�
 - **کتابخانهٔ فایل:** روی منابع برچسب بگذارید و بدون جابه‌جا کردن فایل‌های اصلی، آن‌ها را در مجموعه‌های مجازی مرتب کنید. تصویر، متن و فریم ویدیو برای فایل‌های سازگار پیش‌نمایش دارند. برای منابعی مثل اکشن فتوشاپ، برنامه فقط راهنمای واردکردن را نشان می‌دهد و اکشن را اجرا نمی‌کند.
 - **استودیوی رنگ:** پالت ۳ تا ۸ رنگه بسازید، رنگ‌ها را قفل کنید، کنتراست را بسنجید و خروجی CSS یا GPL بگیرید.
 
-**نصب:** از بخش **Assets** در [پیش‌انتشار بتا ۹](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9)، نصاب x64 و `Setup-SHA256.txt` را بگیرید و پیش از اجرا هش را مقایسه کنید. نصاب امضا ندارد و نصب تمیز ویندوز تأیید نشده است. پیش از آزمون ارتقا، برنامه را ببندید و از فهرست و تنظیمات پشتیبان بگیرید.
+تصاویر زیر مربوط به رابط نسخهٔ قدیمی‌تر بتا ۳ هستند، نه Audit 2.
+
+![کتابخانهٔ فایل، بتا ۳](docs/assets/fa-03-asset-library.webp)
+
+![استودیوی رنگ، بتا ۳](docs/assets/fa-04-color-studio.webp)
+
+**آخرین نسخهٔ پرتابل:** [بتا ۹ Audit 2](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9-audit.2). فایل ZIP و SHA256SUMS.txt را بگیرید؛ پس از استخراج، Open-RealCreativeX.cmd را اجرا کنید. پروفایل پرتابل جداست؛ این نسخه امضا نشده، نصاب نیست و پایدار اعلام نشده است. ۲۰ آزمون ویندوز روی همین بسته پاس شد. آرشیو سورس خودکار گیت‌هاب شامل مستندات توزیع است، نه سورس برنامه.
+
+**نصاب قبلی بتا ۹:** از بخش **Assets** در [پیش‌انتشار بتا ۹](https://github.com/reallabsprojects/RealCreativeX/releases/tag/v1.0.0-beta.9)، نصاب x64 و `Setup-SHA256.txt` را بگیرید و پیش از اجرا هش را مقایسه کنید. نصاب امضا ندارد و نصب تمیز ویندوز تأیید نشده است. پیش از آزمون ارتقا، برنامه را ببندید و از فهرست و تنظیمات پشتیبان بگیرید.
 
 ## Feedback · بازخورد
 
