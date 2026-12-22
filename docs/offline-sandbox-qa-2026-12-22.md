@@ -14,7 +14,7 @@ The archive hash matched inside a clean Windows 10 Sandbox with networking and c
 | Preview | Passed: Persian sample and custom English Hello world. |
 | Exit | Disposable guest closed. |
 
-This was a manual smoke test of the exact portable build, not the previous Beta 9 Setup installer. Signing, complete feature coverage and Windows 11 compatibility remain unverified. The prior 20 native Windows tests were a separate run. No project data migrated and no GIF was captured.
+This was a manual smoke test of the exact portable build, not the previous Beta 9 Setup installer. Signing, complete feature coverage and Windows 11 compatibility remain unverified. The prior 20 native Windows tests were a separate run. No project data migrated. A subsequent run of the same checksum-verified portable build was recorded in a fresh offline Sandbox. [Watch the actual font demo](assets/audit2-font-management-demo.gif) (19 seconds, shortened pauses).
 
 ## فارسی
 هش نسخهٔ پرتابل عمومی بتا ۹ Audit 2 تطبیق داده شد. اجرای نسخه روی Windows Sandbox آفلاین، اسکن یک فونت عمومی با صفر فایل تکراری یا ناخوانا، نمایش مشخصات، جست‌وجو و پیش‌نمایش فارسی و انگلیسی موفق بودند. این آزمون، نصب نصاب قدیمی، امضا و سازگاری ویندوز ۱۱ را تأیید نمی‌کند.

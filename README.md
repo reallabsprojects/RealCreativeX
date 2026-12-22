@@ -26,6 +26,13 @@ RealCreativeX brings font management, file previews, and palette design together
 - **File Library:** Sort, tag, and organize resources in virtual collections without moving the originals. Preview supported images, text, and video frames. For resources like Photoshop actions, see the required app and import steps; RealCreativeX does not execute the actions.
 - **Color Studio:** Generate a 3–8 color palette with six harmony modes, lock swatches, check contrast, and copy CSS or export a GPL palette.
 
+## Current Audit 2 font-management demo
+
+![RealCreativeX Audit 2 actual offline font management demo](docs/assets/audit2-font-management-demo.gif)
+
+Actual screen recording of the released portable Beta 9 Audit 2 running in a clean, offline Windows 10 Sandbox: folder selection, scan of a public test font, filtering, and Persian/English preview. Pauses shortened (19 seconds); no simulated UI or personal data. [Test details](docs/offline-sandbox-qa-2026-12-22.md).
+
+ویدیوی کوتاه واقعی از نسخهٔ پرتابل منتشرشده: انتخاب پوشه، اسکن Vazirmatn، جست‌وجو و پیش‌نمایش فارسی و انگلیسی. زمان مکث‌ها کوتاه شده است؛ رابط مصنوعی نیست.
 ## Interface screenshots (earlier Beta 3; not current Audit 2)
 
 ![Asset Library, earlier Beta 3](docs/assets/en-03-asset-library.webp)
