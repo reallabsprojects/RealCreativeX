@@ -46,3 +46,22 @@ Native release assets / فایل‌های پیوست ریلیز
 - [ ] Verify public links and actual release state after publishing, then announce to approved channels; track genuine feedback, issues and traffic. / بررسی پس از انتشار و بازخورد واقعی.
 
 **Release sign-off / تأیید نهایی:** pending for the next release. A documentation audit is not a new binary release, stability claim or security certification.
+
+## V2 evidence receipt / ثبت شواهد نسخهٔ دوم
+
+Keep every historical record above unchanged. The next candidate must be evaluated against the [master release checklist](https://github.com/reallabsprojects/reallabsprojects/blob/main/RELEASE_CHECKLIST.md). Record PASS, PARTIAL, FAIL, UNVERIFIED or N/A with a reason, exact commit/artifact, test environment and dated evidence; an unchecked P0 (or unresolved P0 PARTIAL) blocks a release. N/A needs an explicit product-scope reason. No score overrides a blocking gate.
+
+- [ ] G01–G04: review README/hero, About/topics/social preview, folder structure and original/third-party scope, support/examples/recovery and versioned links. / بررسی معرفی، ساختار، حقوق و مستندات.
+- [ ] G05–G06: record source/build scope, actual CI/test outcomes and contribution/triage evidence; do not infer test success from a workflow file. / ثبت ساخت، تست، CI و مشارکت.
+- [ ] G07–G09: record exact release/tag/asset provenance, hashes/signature as applicable, security checks, privacy, supported-platform usability/accessibility and current visual evidence. / ثبت منشأ، امضا، امنیت و تجربه کاربر.
+- [ ] G10: owner approves exact candidate; verify public readback after publication, keep prior artifact and report regressions or pause promotion. / تایید مالک، بررسی پس از انتشار و بازخورد.
+
+### Candidate-specific evidence / شواهد ویژهٔ محصول
+- [ ] Match portable build and any future Setup to an explicit source/build receipt and release identity; verify profile/catalog preservation, upgrade/failure rollback, font and media dependency notices, signing. / انطباق بسته و نصاب، حفظ کاتالوگ، مجوز و امضا.
+- [ ] Keep actual Audit 2 font GIF labeled; capture any future release-specific demo with synthetic content and distinguish prior screenshots. / ثبت دموی واقعی همان نسخه.
+
+Receipt: candidate commit and tag; exact artifact/SHA-256; dated environment; commands/result and skips; privacy/rights/security scope; links/screenshots; rollback decision; owner sign-off. Preserve old releases and never imply that this documentation update is an app release.
+
+فرم ثبت: کامیت و تگ، هش فایل، تاریخ و محیط، دستور و نتیجهٔ واقعی با موارد اجرا‌نشده، دامنهٔ امنیت و حقوق، لینک و شواهد تصویری، تصمیم بازگردانی و تأیید مالک. این بخش انتشار نرم‌افزار نیست.
+
+[Support and recovery / پشتیبانی و بازگردانی](docs/preview-support.md)

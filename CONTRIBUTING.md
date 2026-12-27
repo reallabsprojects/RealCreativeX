@@ -27,3 +27,8 @@ Good first documentation tasks (suggestions, not open tickets):
 پیشنهاد کار ساده برای شروع (گزارش ثبت‌شده نیست):
 - هماهنگی متن فارسی و انگلیسی راه‌اندازی نسخهٔ قابل حمل جاری را بررسی کنید.
 - متن جایگزین تصاویر صفحات عمومی را بررسی و پیشنهاد خواناتر ارائه کنید.
+
+## Review handoff / تحویل برای بازبینی
+Use the existing [PR template](.github/PULL_REQUEST_TEMPLATE.md). Include the affected version or page, an exact diff, safe reproduction with synthetic data, checks actually run and known limitations. For the smallest change, use a clearly scoped commit (for example, docs: clarify preview scope); do not bundle a release, rights change or runtime action with a documentation proposal. See the [support guide](docs/preview-support.md) and [release checklist](RELEASE_CHECKLIST.md).
+
+از قالب موجود PR استفاده کنید؛ نسخه یا صفحه، تغییر دقیق، مراحل بازتولید با دادهٔ مصنوعی، نتیجهٔ واقعی آزمون و محدودیت‌ها را بنویسید. تغییر مستندات را با انتشار، تغییر حقوق یا اجرای سرویس ترکیب نکنید.

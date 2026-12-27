@@ -25,3 +25,7 @@ Describe the behavior and how you would know it works. / رفتار پیشنها
 Do not include credentials, private files, personal paths or personal data. Native application source is not published; feedback does not require access to it.
 
 اطلاعات ورود، فایل خصوصی، مسیرهای شخصی یا اطلاعات هویتی ارسال نکنید. کد برنامهٔ بومی منتشر نشده و برای بازخورد لازم نیست.
+
+## Alternatives and acceptance / جایگزین‌ها و پذیرش
+
+What alternatives did you consider? What observable result would satisfy the request, and what is outside its scope? / چه گزینه‌های دیگری بررسی شدند؟ معیار نتیجهٔ قابل‌مشاهده و موارد خارج از محدوده چیست؟

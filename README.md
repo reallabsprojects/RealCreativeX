@@ -89,3 +89,5 @@ Built by **Real Labs** · Creator: **Amir Mirbagheri**
 [YouTube](https://www.youtube.com/@RealLabsProjects) · [Instagram](https://www.instagram.com/reallabsprojects/) · [Telegram](https://t.me/Reallabsprojects)
 
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
+
+[Preview troubleshooting and recovery / راهنمای رفع مشکل و بازگردانی](docs/preview-support.md) · [Contribution guide / راهنمای مشارکت](CONTRIBUTING.md) · [Security reporting / گزارش امنیتی](SECURITY.md).
