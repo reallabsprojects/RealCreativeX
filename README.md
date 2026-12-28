@@ -91,3 +91,13 @@ Built by **Real Labs** · Creator: **Amir Mirbagheri**
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
 
 [Preview troubleshooting and recovery / راهنمای رفع مشکل و بازگردانی](docs/preview-support.md) · [Contribution guide / راهنمای مشارکت](CONTRIBUTING.md) · [Security reporting / گزارش امنیتی](SECURITY.md).
+
+## Start exploring in about 60 seconds
+
+Watch existing 19-second actual offline Sandbox font demo and read Audit 2 notes; optional executable evaluation only after verifying exact release SHA and allowed security policy.
+
+This is a short orientation, not an installation-time promise. Prepare documented prerequisites before running local examples. See the [release readiness checklist](RELEASE_CHECKLIST.md) for known limits and exact version evidence.
+
+[Roadmap and feedback priorities](ROADMAP.md) · [راهنمای فارسی](README.fa.md)
+
+**Feedback:** Describe font or asset search issue with version, sanitized OS/locale and steps. [Issues](https://github.com/reallabsprojects/RealCreativeX/issues). Use SECURITY for vulnerability reports; no private data.
